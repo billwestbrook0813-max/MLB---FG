@@ -1,0 +1,10 @@
+[
+  {
+    "date": "2025-09-10",
+    "player_id": 123,
+    "player": "John Doe",
+    "team": "Atlanta Braves",
+    "type": "10-day injured list",
+    "text": "Placed on 10-day IL (hamstring)."
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "date": "2025-09-10",
+  "datasets": [
+    {
+      "name": "team_batting",
+      "csv": "/data/2025-09-10/team_batting.csv",
+      "json": "/data/2025-09-10/team_batting.json",
+      "rows": 3,
+      "cols": [
+        "team",
+        "g",
+        "pa",
+        "wrc+",
+        "bb%",
+        "k%",
+        "iso",
+        "obp",
+        "slg"
+      ]
+    },
+    {
+      "name": "pitching_standard",
+      "csv": "/data/2025-09-10/pitching_standard.csv",
+      "json": "/data/2025-09-10/pitching_standard.json",
+      "rows": 3,
+      "cols": [
+        "team",
+        "era",
+        "fip",
+        "xfip",
+        "k/9",
+        "bb/9",
+        "hr/9",
+        "war"
+      ]
+    }
+  ],
+  "source": "FanGraphs CSV exports or local demo CSVs",
+  "note": "Cached once per day. Be nice to FanGraphs."
+}

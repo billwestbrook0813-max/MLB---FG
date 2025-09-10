@@ -1,0 +1,28 @@
+[
+  {
+    "game_pk": 999999,
+    "date": "2025-09-10",
+    "game_time_utc": "2025-09-10T18:05:00Z",
+    "home": "Milwaukee Brewers",
+    "away": "Chicago Cubs",
+    "venue_id": 1234,
+    "lat": 43.028,
+    "lon": -87.971,
+    "weather": {
+      "hourly": {
+        "time": [
+          "2025-09-10T18:00",
+          "2025-09-10T19:00"
+        ],
+        "temperature_2m": [
+          22.1,
+          21.7
+        ],
+        "wind_speed_10m": [
+          4.5,
+          4.9
+        ]
+      }
+    }
+  }
+]

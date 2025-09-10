@@ -1,0 +1,21 @@
+# Real FanGraphs CSV links go here (use the "Export/Download Data" CSV=1 URLs).
+datasets:
+  - name: batting_standard
+    url: "https://www.fangraphs.com/leaders.aspx?pos=all&stats=bat&lg=all&qual=0&type=8&season=2025&month=0&season1=2025&ind=0&team=0&rost=0&age=0&filter=&players=0&csv=1"
+
+  - name: pitching_standard
+    url: "https://www.fangraphs.com/leaders.aspx?pos=all&stats=pit&lg=all&qual=0&type=8&season=2025&month=0&season1=2025&ind=0&team=0&rost=0&age=0&filter=&players=0&csv=1"
+
+  - name: team_batting
+    url: "https://www.fangraphs.com/leaders.aspx?pos=all&stats=bat&lg=all&qual=0&type=8&season=2025&month=0&season1=2025&ind=0&team=0&rost=0&age=0&filter=&players=0&team=0,ts&csv=1"
+
+
+  # === Add these with CSV=1 links copied from FanGraphs ===
+  - name: starting_pitchers_advanced   # player-level pitching with ERA- (filter: role=SP / 'Starter')
+    url: "https://www.fangraphs.com/leaders.aspx?pos=all&stats=pit&lg=all&qual=0&type=1&season=2025&month=0&season1=2025&ind=0&team=0&rost=0&age=0&filter=&players=0&csv=1"
+
+  - name: team_offense                 # team batting wRC+, WAR, Off, Def, BsR
+    url: "https://www.fangraphs.com/leaders.aspx?pos=all&stats=bat&lg=all&qual=0&type=8&season=2025&month=0&season1=2025&ind=0&team=0,ts&rost=0&age=0&filter=&players=0&csv=1"
+
+  - name: team_relief_pitching         # team reliever-only pitching table with FIP/xERA
+    url: "https://www.fangraphs.com/leaders/splits-leaderboards?splitArr=42,43,44&position=P&stats=rel&lg=all&season=2025&season1=2025&groupBy=team&sort=5,1&csv=1"

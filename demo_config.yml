@@ -1,0 +1,7 @@
+# Demo config that uses local sample CSVs so you can run without internet.
+datasets:
+  - name: team_batting
+    url: "file:///mnt/data/mlb-fg/resources/sample_team_batting.csv"
+
+  - name: pitching_standard
+    url: "file:///mnt/data/mlb-fg/resources/sample_pitching_standard.csv"

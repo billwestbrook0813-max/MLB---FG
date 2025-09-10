@@ -1,0 +1,11 @@
+# You don't need to paste any FanGraphs links.
+# These presets are turned into CSV=1 URLs automatically for the current MLB season.
+datasets:
+  - name: team_offense
+    preset: team_offense
+
+  - name: team_relief_pitching
+    preset: team_relief_pitching
+
+  - name: starting_pitchers_advanced
+    preset: starting_pitchers_advanced

@@ -1,0 +1,16 @@
+[
+  {
+    "home": "Atlanta Braves",
+    "away": "Los Angeles Dodgers",
+    "commence_time": "2025-09-10T23:20:00Z",
+    "home_ml": -140,
+    "away_ml": 120,
+    "home_imp": 0.5833333333333334,
+    "away_imp": 0.45454545454545453,
+    "total": 9.5,
+    "over_price": -105,
+    "under_price": -115,
+    "over_imp": 0.5121951219512195,
+    "under_imp": 0.5348837209302325
+  }
+]
